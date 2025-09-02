@@ -1,0 +1,52 @@
+Source: node-audiobookshelf
+Section: javascript
+Priority: optional
+Maintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>
+Uploaders: FIX_ME debian author
+Testsuite: autopkgtest-pkg-nodejs
+Build-Depends:
+ debhelper-compat (= 13)
+ , dh-sequence-nodejs
+ , dh-nodejs
+Standards-Version: 4.7.2
+Homepage: https://www.audiobookshelf.org/
+Vcs-Git: https://salsa.debian.org/js-team/node-audiobookshelf.git
+Vcs-Browser: https://salsa.debian.org/js-team/node-audiobookshelf
+Rules-Requires-Root: no
+
+Package: node-audiobookshelf
+Architecture: all
+Depends:
+ ${misc:Depends}
+ , node-axios (>= 0.27.2)
+ , node-cookie-parser (>= 1.4.6)
+ , node-express (>= 4.17.1)
+ , node-express-rate-limit (>= 7.5.1)
+ , node-express-session (>= 1.17.3)
+ , node-graceful-fs (>= 4.2.10)
+ , node-htmlparser2 (>= 8.0.1)
+ , node-lru-cache (>= 10.0.3)
+ , node-node-unrar-js (>= 2.0.2)
+ , node-nodemailer (>= 6.9.13)
+ , node-openid-client (>= 5.6.1)
+ , node-p-throttle (>= 4.1.1)
+ , passportjs (>= 0.6.0)
+ , node-passport-jwt (>= 4.0.1)
+ , node-semver (>= 7.6.3)
+ , node-sequelize (>= 6.35.2)
+ , node-socket.io (>= 4.5.4)
+ , node-sqlite3 (>= 5.1.7)
+ , node-ssrf-req-filter (>= 1.1.0)
+ , node-xml2js (>= 0.5.0)
+Description: FIX_ME write the Debian package description
+ Write the short and long descriptions for the Debian package as
+ explained in the Developer's Reference, §6.2.1 – §6.2.3.
+ .
+ You can start with the short upstream package description,
+ “Self-hosted audiobook and podcast server”.
+ .
+ Be aware that most upstream package descriptions are not written to
+ conform with Debian package guidelines. You need to explain the role
+ of this package for a Debian audience.
+ .
+ Node.js is an event-based server-side JavaScript engine.
