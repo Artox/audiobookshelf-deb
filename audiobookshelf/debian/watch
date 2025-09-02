@@ -1,7 +1,3 @@
 version=4
-# It is not recommended use npmregistry. Please investigate more.
-# Origin url: FIX_ME repo url
-# Take a look at https://wiki.debian.org/debian/watch/
-opts="searchmode=plain,pgpmode=none" \
- https://registry.npmjs.org/audiobookshelf \
- https://registry.npmjs.org/audiobookshelf/-/audiobookshelf-(\d[\d\.]*)@ARCHIVE_EXT@
+opts="searchmode=plain,pgpmode=none"
+https://github.com/advplyr/audiobookshelf/tags .*/v(\d.*)@ARCHIVE_EXT@

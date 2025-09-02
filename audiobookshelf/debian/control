@@ -2,7 +2,7 @@ Source: node-audiobookshelf
 Section: javascript
 Priority: optional
 Maintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>
-Uploaders: FIX_ME debian author
+Uploaders: Josua Mayer <josua.mayer@jm0.eu>
 Testsuite: autopkgtest-pkg-nodejs
 Build-Depends:
  debhelper-compat (= 13)
@@ -38,15 +38,12 @@ Depends:
  , node-sqlite3 (>= 5.1.7)
  , node-ssrf-req-filter (>= 1.1.0)
  , node-xml2js (>= 0.5.0)
-Description: FIX_ME write the Debian package description
- Write the short and long descriptions for the Debian package as
- explained in the Developer's Reference, §6.2.1 – §6.2.3.
+Description: Audiobook library server with modern web ui.
  .
- You can start with the short upstream package description,
- “Self-hosted audiobook and podcast server”.
+ This package provides the audiobookshelf server component
+ providing the web api and web client.
  .
- Be aware that most upstream package descriptions are not written to
- conform with Debian package guidelines. You need to explain the role
- of this package for a Debian audience.
+ The web client supports multiple user accounts, statistics
+ and streaming player.
  .
- Node.js is an event-based server-side JavaScript engine.
+ The api supports many clients including web, iOS and Android apps.
